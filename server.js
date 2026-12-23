@@ -23,24 +23,6 @@ mysql.connect(function (err) {
 
 
 
-// let config = {
-//     host: "127.0.0.1",
-//     user: "root",
-//     password: "REMOVED",
-//     database: "cybernauts",
-//     dateStrings: true
-// }
-// let config = {
-//     host: "btxtepcx8u7on4ybe1se-mysql.services.clever-cloud.com",
-//     user: "uf2ixj3g7jih9sb5",
-    
-//     password: "REMOVED",
-//     database: "btxtepcx8u7on4ybe1se",
-//     dateStrings: true,
-//     connectTimeout: 30000,
-//     keepAliveInitialDelay: 10000,
-//     enableKeepAlive: true,
-// }
 
 
 app.get("/form", function (req, resp) {
